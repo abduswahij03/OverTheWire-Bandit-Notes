@@ -114,4 +114,6 @@ cat ./filename
 
 This can also help when dealing with filenames beginning with a hyphen.
 
-**Status:** Completed – Bandit Level 1.
+**Status: Completed – Bandit Level 1.**
+
+*Note: The actual password is deliberately excluded from this write-up. Keep challenge credentials out of public GitHub repositories.*
