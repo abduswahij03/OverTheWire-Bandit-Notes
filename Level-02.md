@@ -148,4 +148,4 @@ Most importantly, I learned not to immediately look for the answer. Experimentin
 
 **Status: Completed – Bandit Level 2**
 
-
+*Note: The actual password is deliberately excluded from this write-up. Keep challenge credentials out of public GitHub repositories.*
