@@ -147,4 +147,4 @@ Initially, I struggled with the SSH syntax and misunderstood how ports were spec
 
 Although this was an introductory challenge, it gave me a foundation for understanding how to interact with remote Linux systems through a terminal.
 
-**Status:** Completed – Bandit Level 0.
+**Status: Completed – Bandit Level 0.**
