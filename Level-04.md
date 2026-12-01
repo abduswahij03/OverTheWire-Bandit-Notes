@@ -181,6 +181,6 @@ I also learned to use `file` to investigate files before trying to read their co
 
 The Up Arrow was another small but useful discovery because it made repeating commands much easier.
 
-**Status: Level 4 completed.**
+**Status: Completed – Bandit Level 4**
 
 *Note: The actual password is deliberately excluded from this write-up. Keep challenge credentials out of public GitHub repositories.*
