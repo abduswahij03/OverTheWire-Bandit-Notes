@@ -182,4 +182,4 @@ Rather than guessing commands, I used the output of each command to work out my 
 
 **Status: Completed – Bandit Level 3**
 
-
+*Note: The actual password is deliberately excluded from this write-up. Keep challenge credentials out of public GitHub repositories.*
